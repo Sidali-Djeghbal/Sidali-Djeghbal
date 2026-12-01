@@ -68,5 +68,5 @@ Open to **junior/mid-level remote Frontend & UI Engineer** opportunities and tec
 </p>
 
 <div align="center">
-  <img src="https://github.com/Sidali-Djeghbal/Sidali-Djeghbal/blob/main/profile-3d-contrib/profile-green-animate.svg" alt="GitHub 3D Contributions" />
+  <img src="https://github.com/Sidali-Djeghbal/Sidali-Djeghbal/blob/main/profile-3d-contrib/profile-night-green.svg" alt="GitHub 3D Contributions" />
 </div>
